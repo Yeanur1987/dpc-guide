@@ -4,10 +4,6 @@ title: "ডিপিসি সহায়িকা—২০২৬"
 
 [মূল PDF ডাউনলোড](downloads/DPC_Sohayika_2026_Original.pdf){.btn .btn-outline-primary} [সম্পাদনাযোগ্য Word (পর্যালোচনা কপি)](downloads/DPC_Sohayika_2026_Corrected_Review.docx){.btn .btn-outline-secondary}
 
-::: {.callout-note title="ডিজিটাল সংস্করণের অবস্থা"}
-এটি মূল PDF-এর সঙ্গে আংশিকভাবে যাচাইকৃত পর্যালোচনা সংস্করণ। চূড়ান্ত ব্যবহারের আগে মূল PDF-এর সঙ্গে পাঠ মিলিয়ে নিন।
-:::
-
 ![](cover.png){fig-alt="মূল বইয়ের প্রচ্ছদ" width=45% fig-align="center"}
 
 <p class="source-center">গণপ্রজাতন্ত্রী বাংলাদেশ সরকার</p>
