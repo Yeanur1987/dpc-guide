@@ -17,3 +17,14 @@ h1,h2,h3,h4 { line-height: 1.5; color: #174b43; font-weight: 600; }
 .toc-table a { color: #176c58; text-decoration: underline; text-underline-offset: .17em; }
 img { max-width: 100%; height: auto; }
 @media(max-width: 700px) { body { font-size: 16px; } .source-table table { min-width: 520px; } }
+
+/* Official correspondence convention: Secretariat Instructions 2024 reference.
+   Center institutional headings and document subject; group the signing officer at right. */
+main.content h1, main.content h2, main.content .official-heading { text-align: center; }
+main.content .official-letterhead { text-align: center; margin: 0; line-height: 1.65; }
+main.content .official-letterhead + :not(.official-letterhead) { margin-top: .85rem; }
+main.content .signature { text-align: right; margin: 0; line-height: 1.65; }
+main.content :not(.signature) + .signature { margin-top: 1.1rem; }
+main.content .signature + :not(.signature) { margin-top: 1.1rem; }
+main.content .official-date { text-align: right; margin: 0; line-height: 1.65; }
+main.content .official-date + :not(.official-date) { margin-top: .85rem; }

@@ -6,17 +6,17 @@ title: "২০. বেতন গ্রেড ১১–২০-এর পদে �
 
 [এই অংশের Word ফাইল ডাউনলোড](downloads/section-20.docx){.btn .btn-outline-primary}
 
-<p class="source-center">গণপ্রজাতন্ত্রী বাংলাদেশ সরকার</p>
+<p class="source-center official-letterhead">গণপ্রজাতন্ত্রী বাংলাদেশ সরকার</p>
 
-<p>অর্থ মন্ত্রণালয়, অর্থ বিভাগ</p>
+<p class="official-letterhead">অর্থ মন্ত্রণালয়, অর্থ বিভাগ</p>
 
-<p>বাজেট অনুবিভাগ-১, বাজেট অধিশাখা-৩</p>
+<p class="official-letterhead">বাজেট অনুবিভাগ-১, বাজেট অধিশাখা-৩</p>
 
-<p>www.mof.gov.bd</p>
+<p class="official-letterhead">www.mof.gov.bd</p>
 
 <p>স্মারক নং-০৭,০০,০০০০,১০৩,১৮,০০৫.১৮-৯৫৪                                                      তারিখঃ ২৪ নভেম্বর ২০২০</p>
 
-<p class="source-center">পরিপত্র</p>
+<p class="source-center official-letterhead">পরিপত্র</p>
 
 ## বিষয়ঃ বেতন গ্রেড ১১-২০ পর্যন্ত পদে সরকারি কর্মচারী নিয়োগ সংক্রান্ত।
 
@@ -28,13 +28,13 @@ title: "২০. বেতন গ্রেড ১১–২০-এর পদে �
 
 <p>81 যথাযথ কর্তৃপক্ষের অনুমোদনক্রমে জারিকৃত এ পরিপত্র অবিলম্বে কার্যকর হবে।</p>
 
-<p>(মোঃ তৌহিদুল ইসলাম)</p>
+<p class="signature">(মোঃ তৌহিদুল ইসলাম)</p>
 
-<p>উপসচিব</p>
+<p class="signature">উপসচিব</p>
 
-<p>৯৫৬৩১৮৬</p>
+<p class="signature">৯৫৬৩১৮৬</p>
 
-<p>ই-মেইল: touhiduli@finance.gov.bd</p>
+<p class="signature">ই-মেইল: touhiduli@finance.gov.bd</p>
 
 <p>বিতরণ (জ্যেষ্ঠতার ক্রমানুসারে নয়):</p>
 

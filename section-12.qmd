@@ -6,15 +6,15 @@ title: "১২. ১১–২০ গ্রেডের পদে নিয়ো�
 
 [এই অংশের Word ফাইল ডাউনলোড](downloads/section-12.docx){.btn .btn-outline-primary}
 
-<p class="source-center">গণপ্রজাতন্ত্রী বাংলাদেশ সরকার</p>
+<p class="source-center official-letterhead">গণপ্রজাতন্ত্রী বাংলাদেশ সরকার</p>
 
-<p>জনপ্রশাসন মন্ত্রণালয়</p>
+<p class="official-letterhead">জনপ্রশাসন মন্ত্রণালয়</p>
 
-<p>বিধি-১ শাখা।</p>
+<p class="official-letterhead">বিধি-১ শাখা।</p>
 
-<p>(www.mopa.gov.bd)</p>
+<p class="official-letterhead">(www.mopa.gov.bd)</p>
 
-<p class="source-center">পরিপত্র</p>
+<p class="source-center official-letterhead">পরিপত্র</p>
 
 <p>নং- ০৫.০০,০০০০,১৭০.০৬.০৩৬.১৩-২৬                                       তারিখঃ  ৪ মাঘ, ১৪৩০, ০৭ ফেব্রুয়ারি ২০২৪</p>
 
@@ -120,9 +120,9 @@ title: "১২. ১১–২০ গ্রেডের পদে নিয়ো�
 
 <p>৭। এই আদেশ অবিলম্বে কার্যকর হইবে।</p>
 
-<p>(মোহাম্মদ মেজবাহ্ উদ্দিন চৌধুরী)</p>
+<p class="signature">(মোহাম্মদ মেজবাহ্ উদ্দিন চৌধুরী)</p>
 
-<p>সিনিয়র সচিব</p>
+<p class="signature">সিনিয়র সচিব</p>
 
 <p>বিতরণঃ</p>
 
