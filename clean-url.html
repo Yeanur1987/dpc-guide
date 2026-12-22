@@ -1,0 +1,9 @@
+<script>
+(() => {
+  const url = new URL(window.location.href);
+  if (url.searchParams.get("utm_source")?.toLowerCase() === "chatgpt.com") {
+    url.searchParams.delete("utm_source");
+    window.history.replaceState(window.history.state, "", url.pathname + url.search + url.hash);
+  }
+})();
+</script>

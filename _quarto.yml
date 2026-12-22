@@ -73,6 +73,7 @@ format:
     from: markdown-smart
     theme: cosmo
     css: styles.css
+    include-in-header: clean-url.html
     mainfont: "Noto Serif Bengali"
     fontsize: 18px
     linestretch: 1.8
