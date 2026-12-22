@@ -1,0 +1,84 @@
+project:
+  type: book
+  output-dir: docs
+  resources:
+    - "downloads/**"
+    - cover.png
+
+book:
+  title: "ডিপিসি সহায়িকা—২০২৬"
+  subtitle: "দ্বিতীয় সংস্করণ · জুলাই ২০২৬"
+  author: "জনপ্রশাসন মন্ত্রণালয়"
+  cover-image: cover.png
+  search: true
+  page-navigation: true
+  sidebar:
+    style: docked
+    background: light
+    collapse-level: 1
+  chapters:
+    - index.qmd
+    - contents.qmd
+    - part: "নিয়োগ ও পদোন্নতির কার্যপদ্ধতি"
+      chapters:
+        - section-01.qmd
+        - section-02.qmd
+        - section-03.qmd
+        - section-04.qmd
+    - part: "সাম্প্রতিক পরিপত্র ও নীতিমালা"
+      chapters:
+        - section-05.qmd
+        - section-06.qmd
+        - section-07.qmd
+        - section-08.qmd
+        - section-09.qmd
+        - section-10.qmd
+    - part: "কোটা, কমিটি ও নিয়োগসংক্রান্ত নীতিমালা"
+      chapters:
+        - section-11.qmd
+        - section-12.qmd
+        - section-13.qmd
+        - section-14.qmd
+        - section-15.qmd
+        - section-16.qmd
+        - section-17.qmd
+        - section-18.qmd
+    - part: "প্রশাসনিক নির্দেশনা ও পদনাম"
+      chapters:
+        - section-19.qmd
+        - section-20.qmd
+        - section-21.qmd
+        - section-22.qmd
+        - section-23.qmd
+    - part: "জ্যেষ্ঠতা, পদোন্নতি ও পূর্ববর্তী বিধিমালা"
+      chapters:
+        - section-24.qmd
+        - section-25.qmd
+        - section-26.qmd
+        - section-27.qmd
+        - section-28.qmd
+        - section-29.qmd
+        - section-30.qmd
+        - section-31.qmd
+    - part: "গোপনীয় অনুবেদন ও পরীক্ষার্থী যাচাই"
+      chapters:
+        - section-32.qmd
+        - section-33.qmd
+
+
+lang: bn
+
+format:
+  html:
+    from: markdown-smart
+    theme: cosmo
+    css: styles.css
+    mainfont: "Noto Serif Bengali"
+    fontsize: 18px
+    linestretch: 1.8
+    toc: true
+    toc-location: right
+    toc-depth: 3
+    toc-title: "এই অংশের সূচিপত্র"
+    number-sections: false
+    anchor-sections: true

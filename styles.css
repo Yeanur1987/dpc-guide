@@ -1,0 +1,19 @@
+@import url("https://fonts.googleapis.com/css2?family=Noto+Serif+Bengali:wght@400;500;600;700&display=swap");
+:root { --bs-body-font-family: "Noto Serif Bengali", "Bangla Sangam MN", serif; }
+body { font-family: var(--bs-body-font-family); line-height: 1.8; color: #202b34; }
+main.content p { overflow-wrap: anywhere; }
+h1,h2,h3,h4 { line-height: 1.5; color: #174b43; font-weight: 600; }
+.sidebar nav .sidebar-item { line-height: 1.55; }
+.source-center, .cover-title { text-align: center; }
+.cover-title { font-size: 1.45em; font-weight: 700; margin: 1.5rem auto; }
+.source-page { text-align: center; font-size: .85rem; color: #626b70; border-bottom: 1px solid #e5e9e7; margin: 1.5rem 0 .7rem; }
+.source-range { color: #536b63; border-bottom: 1px solid #cbd9d5; font-size: .88rem; padding-bottom: .6rem; }
+.signature { text-align: right; }
+.source-table { overflow-x: auto; margin: 1.1rem 0; }
+.source-table table { width: 100%; border-collapse: collapse; font-size: .92rem; line-height: 1.65; }
+.source-table td, .source-table th { vertical-align: top; padding: .45rem .55rem; border: 1px solid #c9d4d0; }
+.source-table th { background: #edf4f0; color: #174b43; }
+.toc-table td:first-child, .toc-table td:last-child { white-space: nowrap; }
+.toc-table a { color: #176c58; text-decoration: underline; text-underline-offset: .17em; }
+img { max-width: 100%; height: auto; }
+@media(max-width: 700px) { body { font-size: 16px; } .source-table table { min-width: 520px; } }
